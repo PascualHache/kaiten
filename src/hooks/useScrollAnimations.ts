@@ -193,7 +193,12 @@ export function useScrollAnimations({ intensity = "media" }: Options = {}) {
       );
 
       cleanup = () => mm.revert();
-    })();
+    })().catch(() => {
+      /* Chunk de GSAP sin cargar (red móvil caída, despliegue nuevo con otro
+         hash…): el contenido ya está visible y estático, no hay nada que
+         recuperar. Sin este catch, Sentry lo recoge como rechazo no manejado
+         ("Importing a module script failed."). */
+    });
 
     return () => {
       cancelled = true;
@@ -210,6 +215,10 @@ export function useScrollAnimations({ intensity = "media" }: Options = {}) {
  * todavía no se ha cargado.
  */
 export async function refreshScrollTriggers() {
-  const { ScrollTrigger } = await import("gsap/ScrollTrigger");
-  ScrollTrigger.refresh();
+  try {
+    const { ScrollTrigger } = await import("gsap/ScrollTrigger");
+    ScrollTrigger.refresh();
+  } catch {
+    // Sin GSAP no hay triggers que recolocar.
+  }
 }

@@ -130,7 +130,9 @@ export function useNosotrosMotion(root: RefObject<HTMLElement | null>) {
       );
 
       cleanup = () => mm.revert();
-    })();
+    })().catch(() => {
+      // Sin GSAP el contenido se queda estático (ver useScrollAnimations).
+    });
 
     return () => {
       cancelled = true;

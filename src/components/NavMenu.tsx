@@ -87,7 +87,9 @@ function NavMenu({ links, onClose }: NavMenuProps) {
         delay: 0.25,
         ease: "power3.out",
       });
-    })();
+    })().catch(() => {
+      // Sin GSAP el menú aparece sin animación de entrada.
+    });
 
     return () => {
       cancelled = true;
@@ -100,7 +102,14 @@ function NavMenu({ links, onClose }: NavMenuProps) {
     closingRef.current = true;
     if (!menu) return onClose();
 
-    const { gsap } = await import("gsap");
+    let gsap: typeof import("gsap").gsap;
+    try {
+      ({ gsap } = await import("gsap"));
+    } catch {
+      /* Sin GSAP se cierra en seco. Si no, `closingRef` quedaba en true y el
+         menú no se podía cerrar nunca. */
+      return onClose();
+    }
     const reduce = window.matchMedia(REDUCED_MOTION).matches;
     gsap.to(
       menu,
