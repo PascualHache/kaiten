@@ -137,6 +137,7 @@ export const es = {
     privacy: "Política de privacidad",
     legal: "Aviso legal",
     cookies: "Cookies",
+    signatureBy: "Desarrollado por",
   },
 
   error: {

@@ -128,6 +128,7 @@ export const en: UiDict = {
     privacy: "Privacy policy",
     legal: "Legal notice",
     cookies: "Cookies",
+    signatureBy: "Developed by",
   },
 
   error: {

@@ -129,6 +129,7 @@ export const ca: UiDict = {
     privacy: "Política de privacitat",
     legal: "Avís legal",
     cookies: "Galetes",
+    signatureBy: "Desenvolupat per",
   },
 
   error: {
