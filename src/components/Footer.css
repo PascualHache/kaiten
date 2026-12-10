@@ -330,6 +330,12 @@ a.footer__social-pill:hover {
   color: rgba(230, 229, 225, 0.7);
 }
 
+/* La firma del autor de la web cierra la barra, empujada al borde derecho.
+   Hereda color y tamaño de .footer__legal, como pide su kit. */
+.footer__signature {
+  margin-left: auto;
+}
+
 /* ─── Watermark ──────────────────────────────────────── */
 
 /* Marca de agua de la columna de cámaras: se sale del flujo y ocupa toda la

@@ -9,6 +9,7 @@ import logoText from "../assets/logos/logo_text.png";
 import logoK from "../assets/logos/logo_k.png";
 import { bookingHref } from "../data/booking";
 import { useUi } from "../i18n";
+import Signature from "./Signature";
 import "./Footer.css";
 
 const LIVE_CAMS_URL = "https://www.baqueira.es/en/webcams";
@@ -188,6 +189,7 @@ function Footer() {
           <Link to="/privacidad">{ui.footer.privacy}</Link>
           <Link to="/aviso-legal">{ui.footer.legal}</Link>
           <Link to="/cookies">{ui.footer.cookies}</Link>
+          <Signature className="footer__signature" />
         </div>
       </div>
     </footer>
