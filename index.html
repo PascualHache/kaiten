@@ -100,6 +100,15 @@
       name="twitter:image:alt"
       content="Kaiten — escuela de esquí en Baqueira Beret"
     />
+    <!--
+      Texto estático de #root (src/seo/staticBody.ts), para los lectores que no
+      ejecutan JavaScript. Oculto mientras carga la app, que lo sustituye al
+      montar; sin JavaScript, <noscript> lo vuelve a mostrar. Por hoja de
+      estilos y no con `hidden`: los extractores de texto descartan `hidden`.
+      El plugin de SEO falla el build si desaparece esta etiqueta.
+    -->
+    <style class="seo-static-style">.seo-static{display:none}</style>
+    <noscript><style>.seo-static{display:block;padding:1.5rem}</style></noscript>
   </head>
   <body>
     <div id="root"></div>
