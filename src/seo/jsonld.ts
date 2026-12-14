@@ -25,8 +25,8 @@ import { OG_IMAGE, SITE_URL, canonicalUrl, findRoute } from "./routes";
 /** Identificador estable de la escuela: el resto de nodos lo referencian. */
 const BUSINESS_ID = `${SITE_URL}/#escuela`;
 
-const PHONE = "+34699820954";
-const EMAIL = "kaitenski@gmail.com";
+export const PHONE = "+34699820954";
+export const EMAIL = "kaitenski@gmail.com";
 
 /**
  * Coordenadas del punto de encuentro (Baqueira 1800, salida del telecabina),

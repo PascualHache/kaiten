@@ -5,6 +5,7 @@ import { ACTIVITIES } from "../src/data/activities.ts";
 import { bookingHref } from "../src/data/booking.ts";
 import { ROUTES, SITE_URL, canonicalUrl } from "../src/seo/routes.ts";
 import { jsonLdFor } from "../src/seo/jsonld.ts";
+import { staticBodyFor } from "../src/seo/staticBody.ts";
 
 /**
  * Prerender del <head>, sitemap y robots.
@@ -19,10 +20,12 @@ import { jsonLdFor } from "../src/seo/jsonld.ts";
  * de aplicar los `rewrites`, así que `/tarifas` sirve su propio fichero y solo
  * las URL inventadas caen en el comodín.
  *
- * No se renderiza el cuerpo: sigue siendo `<div id="root"></div>` y React lo
- * pinta igual que ahora. Para los bots sociales el <head> es todo lo que
- * leen; para el texto haría falta SSR, que traería hidratación, `window` en
- * tiempo de render y el idioma detectado del navegador. No compensa hoy.
+ * El cuerpo no se renderiza con React: haría falta SSR, que traería
+ * hidratación, `window` en tiempo de render y el idioma detectado del
+ * navegador. En su lugar, `#root` lleva un bloque de texto plano con los datos
+ * de la ruta (`src/seo/staticBody.ts`) para los lectores que no ejecutan
+ * JavaScript — los de Claude o ChatGPT no veían ni un precio. React lo
+ * sustituye al montar.
  *
  * Sin dependencias nuevas: solo `node:fs` y los datos de `src/seo`.
  */
@@ -106,6 +109,11 @@ function buildHead(html, route) {
     );
   }
 
+  const body = staticBodyFor(route.path);
+  if (body) {
+    out = out.replace('<div id="root"></div>', `<div id="root">${body}</div>`);
+  }
+
   return out;
 }
 
@@ -163,6 +171,8 @@ export default function seo() {
         'rel="canonical"',
         'property="og:title"',
         'name="twitter:title"',
+        '<div id="root"></div>',
+        'class="seo-static-style"',
       ]) {
         if (!base.includes(tag)) {
           throw new Error(
