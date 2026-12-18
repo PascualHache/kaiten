@@ -1,4 +1,5 @@
 import Hero from '../components/Hero'
+import MontaraBanner from '../components/MontaraBanner'
 import Experiences from '../components/Experiences'
 import Reviews from '../components/Reviews'
 import BookingBand from '../components/BookingBand'
@@ -15,6 +16,7 @@ function Home() {
       <section className="home__hero-section">
         <Hero />
       </section>
+      <MontaraBanner />
       <Experiences />
       {SHOW_REVIEWS && <Reviews />}
       <BookingBand />

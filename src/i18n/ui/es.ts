@@ -36,6 +36,7 @@ export const es = {
     waDiscounts: "DESCUENTOS EXCLUSIVOS",
     waInfo: "Hola, quiero información sobre vuestras experiencias",
     waBooking: "Hola, quiero reservar una experiencia",
+    waMontara: "Hola, quiero el cupón del 15% para alquilar material en Montara Baqueira",
   },
 
   nav: {
@@ -60,6 +61,16 @@ export const es = {
     photoAlt: "Esquiador en Baqueira Beret",
     tagline: "Escuela de esquí en Baqueira Beret",
     seeExperiences: "Ver experiencias",
+  },
+
+  /** Banner de la colaboración con Montara Baqueira, bajo el hero.
+   *  En `title`, lo que va entre ** ** sale con el marcador lima. */
+  montaraBanner: {
+    eyebrow: "Kaiten × Montara Baqueira",
+    title: "**15%** en el alquiler de tu material",
+    text: "Pídenos el cupón por WhatsApp y úsalo al reservar en montarabaqueira.com",
+    button: "Pedir mi cupón",
+    link: "Ver Montara",
   },
 
   experiences: {
