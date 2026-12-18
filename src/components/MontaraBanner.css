@@ -1,9 +1,11 @@
-/* Banner Montara Baqueira — bajo el hero de la portada.
+/* Banner Montara Baqueira — al final de la portada, entre BookingBand y el
+   footer. Sin padding arriba: el hueco ya lo da el padding inferior de
+   BookingBand; abajo, el mismo, para que quede centrado entre ella y el footer.
    Rejilla de un solo nivel: en escritorio el logo y las acciones abarcan las
    tres filas del texto; en móvil el logo acompaña al eyebrow y el resto baja. */
 
 .montara-banner {
-  padding: clamp(2rem, 4vw, 3rem) clamp(1.5rem, 5vw, 5rem) 0;
+  padding: 0 clamp(1.5rem, 5vw, 5rem) clamp(2rem, 4vw, 3rem);
   background-color: var(--color-surface);
 }
 

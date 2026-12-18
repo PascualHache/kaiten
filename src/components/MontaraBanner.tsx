@@ -5,7 +5,7 @@ import logoMontara from '../assets/logos/logo_montara.webp'
 import './MontaraBanner.css'
 
 /* Banner de la colaboración con Montara Baqueira (alquiler de material), justo
- * bajo el hero de la portada. El cupón del 15% no se publica: se pide por
+ * al final de la portada, entre BookingBand y el footer. El cupón del 15% no se publica: se pide por
  * WhatsApp con el mensaje ya redactado, el mismo wa.me que BookingBand y la
  * píldora. El enlace secundario lleva a la web de Montara, donde se aplica.
  *

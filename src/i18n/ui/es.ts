@@ -62,7 +62,7 @@ export const es = {
     seeExperiences: "Ver experiencias",
   },
 
-  /** Banner de la colaboración con Montara Baqueira, bajo el hero.
+  /** Banner de la colaboración con Montara Baqueira, al final de la portada.
    *  En `title`, lo que va entre ** ** sale con el marcador lima. */
   montaraBanner: {
     eyebrow: "Kaiten × Montara Baqueira",

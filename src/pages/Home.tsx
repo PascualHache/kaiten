@@ -16,10 +16,10 @@ function Home() {
       <section className="home__hero-section">
         <Hero />
       </section>
-      <MontaraBanner />
       <Experiences />
       {SHOW_REVIEWS && <Reviews />}
       <BookingBand />
+      <MontaraBanner />
       <Footer />
     </div>
   )
