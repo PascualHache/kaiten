@@ -27,7 +27,6 @@ export const en: UiDict = {
     },
     waDiscounts: "EXCLUSIVE DISCOUNTS",
     waInfo: "Hi, I'd like information about your experiences",
-    waBooking: "Hi, I'd like to book an experience",
   },
 
   nav: {
@@ -100,7 +99,6 @@ export const en: UiDict = {
       "We suggest an experience and a time",
       "We confirm the booking",
     ],
-    button: "Book on WhatsApp",
   },
 
   waPill: {

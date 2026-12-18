@@ -1,22 +1,13 @@
-import { IconBrandWhatsapp } from '@tabler/icons-react'
 import { useUi } from '../i18n'
 import { RichText } from '../i18n/RichText'
 import './BookingBand.css'
 
-/* Franja de reservas de la portada. El CTA no va a /reservas: aquí la reserva
- * se cierra por WhatsApp, con el mensaje ya redactado. wa.me es el mismo
- * enlace que usan el navbar, el footer y la píldora — en escritorio abre
- * WhatsApp Web y en móvil la app, sin tener que mantener dos URLs. */
-
-const WHATSAPP_BASE = 'https://wa.me/34699820954'
-const PHONE_URL = 'tel:+34699820954'
+/* Franja de reservas de la portada: explica cómo se reserva (hablando con la
+ * escuela). Sin botones propios: la tira CTA del footer, justo debajo, ya
+ * lleva Reservar y WhatsApp. */
 
 export default function BookingBand() {
   const ui = useUi()
-  const whatsappUrl = `${WHATSAPP_BASE}?text=${encodeURIComponent(
-    ui.common.waBooking,
-  )}`
-
   return (
     <section className="booking-band" aria-labelledby="booking-band-title">
       <div className="booking-band__card" data-reveal="">
@@ -41,25 +32,6 @@ export default function BookingBand() {
               </li>
             ))}
           </ol>
-          <div className="booking-band__actions">
-            <a
-              className="booking-band__btn"
-              href={whatsappUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <IconBrandWhatsapp size={18} stroke={2} aria-hidden="true" />
-              {ui.bookingBand.button}
-            </a>
-            {/* Mismo par de acciones que `.reservas__custom`: el teléfono es la
-                salida para quien no quiere escribir. */}
-            <a
-              className="booking-band__btn booking-band__btn--secondary"
-              href={PHONE_URL}
-            >
-              {ui.reservas.call}
-            </a>
-          </div>
         </div>
       </div>
     </section>

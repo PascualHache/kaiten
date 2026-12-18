@@ -35,7 +35,6 @@ export const es = {
     /** Mensajes ya redactados de los enlaces de WhatsApp. */
     waDiscounts: "DESCUENTOS EXCLUSIVOS",
     waInfo: "Hola, quiero información sobre vuestras experiencias",
-    waBooking: "Hola, quiero reservar una experiencia",
   },
 
   nav: {
@@ -108,7 +107,6 @@ export const es = {
       "Te proponemos experiencia y horario",
       "Cerramos la reserva",
     ],
-    button: "Reservar por WhatsApp",
   },
 
   waPill: {

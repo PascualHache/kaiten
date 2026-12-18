@@ -27,7 +27,6 @@ export const ca: UiDict = {
     },
     waDiscounts: "DESCOMPTES EXCLUSIUS",
     waInfo: "Hola, voldria informació sobre les vostres experiències",
-    waBooking: "Hola, voldria reservar una experiència",
   },
 
   nav: {
@@ -100,7 +99,6 @@ export const ca: UiDict = {
       "Et proposem experiència i horari",
       "Tanquem la reserva",
     ],
-    button: "Reservar per WhatsApp",
   },
 
   waPill: {
