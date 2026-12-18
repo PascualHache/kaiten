@@ -27,7 +27,7 @@ export const ca: UiDict = {
     },
     waDiscounts: "DESCOMPTES EXCLUSIUS",
     waInfo: "Hola, voldria informació sobre les vostres experiències",
-    waBooking: "Hola, voldria reservar una experiència",
+    waMontara: "Hola, voldria el cupó del 15% per llogar material a Montara Baqueira",
   },
 
   nav: {
@@ -52,6 +52,14 @@ export const ca: UiDict = {
     photoAlt: "Esquiador a Baqueira Beret",
     tagline: "Escola d'esquí a Baqueira Beret",
     seeExperiences: "Veure experiències",
+  },
+
+  montaraBanner: {
+    eyebrow: "Kaiten × Montara Baqueira",
+    title: "**15%** en el lloguer del teu material",
+    text: "Demana'ns el cupó per WhatsApp i fes-lo servir en reservar a montarabaqueira.com",
+    button: "Demanar el meu cupó",
+    link: "Veure Montara",
   },
 
   experiences: {
@@ -100,7 +108,6 @@ export const ca: UiDict = {
       "Et proposem experiència i horari",
       "Tanquem la reserva",
     ],
-    button: "Reservar per WhatsApp",
   },
 
   waPill: {

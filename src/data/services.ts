@@ -30,7 +30,7 @@ export const SERVICES: Service[] = [
     description:
       "Atención total y corrección constante. Trabajamos contigo en cada bajada para que progreses rápido, ganes confianza y mejores tu técnica desde el primer momento.",
     image: clasesPrivadas,
-    imagePosition: "center 20%",
+    imagePosition: "75% 20%",
     backgroundColor: "var(--color-lavender)",
     textColor: "var(--color-lime)",
     reservasPath: "/reservas/clases-particulares-en-baqueira",

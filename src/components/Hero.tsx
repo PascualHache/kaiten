@@ -1,5 +1,5 @@
 import { Link } from "react-router-dom";
-import { IconArrowDown, IconArrowRight } from "@tabler/icons-react";
+import { IconArrowDown } from "@tabler/icons-react";
 import heroPhoto from "../assets/images/kaiten_home.webp";
 import heroPhotoMobile from "../assets/images/kaiten_home_mobile.webp";
 import { useUi } from "../i18n";
@@ -55,7 +55,6 @@ function Hero() {
         <div className="hero__actions" data-hero-fade="">
           <Link to="/reservas" className="hero__btn hero__btn--primary">
             {ui.common.reserve}
-            <IconArrowRight size={18} stroke={2} />
           </Link>
           <a
             href="#experiencias"

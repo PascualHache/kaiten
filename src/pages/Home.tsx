@@ -1,4 +1,5 @@
 import Hero from '../components/Hero'
+import MontaraBanner from '../components/MontaraBanner'
 import Experiences from '../components/Experiences'
 import Reviews from '../components/Reviews'
 import BookingBand from '../components/BookingBand'
@@ -18,6 +19,7 @@ function Home() {
       <Experiences />
       {SHOW_REVIEWS && <Reviews />}
       <BookingBand />
+      <MontaraBanner />
       <Footer />
     </div>
   )

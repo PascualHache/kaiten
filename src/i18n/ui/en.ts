@@ -27,7 +27,7 @@ export const en: UiDict = {
     },
     waDiscounts: "EXCLUSIVE DISCOUNTS",
     waInfo: "Hi, I'd like information about your experiences",
-    waBooking: "Hi, I'd like to book an experience",
+    waMontara: "Hi, I'd like the 15% coupon for equipment rental at Montara Baqueira",
   },
 
   nav: {
@@ -52,6 +52,14 @@ export const en: UiDict = {
     photoAlt: "Skier in Baqueira Beret",
     tagline: "Ski school in Baqueira Beret",
     seeExperiences: "See experiences",
+  },
+
+  montaraBanner: {
+    eyebrow: "Kaiten × Montara Baqueira",
+    title: "**15% off** your equipment rental",
+    text: "Ask us for the coupon on WhatsApp and use it when you book at montarabaqueira.com",
+    button: "Get my coupon",
+    link: "Visit Montara",
   },
 
   experiences: {
@@ -100,7 +108,6 @@ export const en: UiDict = {
       "We suggest an experience and a time",
       "We confirm the booking",
     ],
-    button: "Book on WhatsApp",
   },
 
   waPill: {
