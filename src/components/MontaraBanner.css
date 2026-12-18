@@ -1,0 +1,128 @@
+/* Banner Montara Baqueira — bajo el hero de la portada.
+   Rejilla de un solo nivel: en escritorio el logo y las acciones abarcan las
+   tres filas del texto; en móvil el logo acompaña al eyebrow y el resto baja. */
+
+.montara-banner {
+  padding: clamp(2rem, 4vw, 3rem) clamp(1.5rem, 5vw, 5rem) 0;
+  background-color: var(--color-surface);
+}
+
+.montara-banner__card {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  grid-template-areas:
+    "logo eyebrow actions"
+    "logo title   actions"
+    "logo text    actions";
+  align-items: center;
+  gap: var(--space-1) var(--space-8);
+  max-width: var(--content-max);
+  margin: 0 auto;
+  padding: var(--space-6) var(--space-8);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-card);
+  background-color: var(--color-surface-raised);
+}
+
+.montara-banner__logo {
+  grid-area: logo;
+  width: 104px;
+  height: 64px;
+  object-fit: contain;
+}
+
+.montara-banner__eyebrow {
+  grid-area: eyebrow;
+  align-self: end;
+  margin: 0;
+  font-family: var(--font-body);
+  font-size: var(--text-eyebrow);
+  line-height: 1.4;
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--color-text-accent);
+}
+
+.montara-banner__title {
+  grid-area: title;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: var(--text-h2);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  color: var(--color-text);
+  text-wrap: balance;
+}
+
+/* El porcentaje: marcador lima, no texto en lima (el lima no da contraste). */
+.montara-banner__title strong {
+  padding: 0 0.15em;
+  border-radius: 4px;
+  background-color: var(--color-promo-solid);
+  color: var(--color-on-promo);
+  font-weight: inherit;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+
+.montara-banner__text {
+  grid-area: text;
+  align-self: start;
+  margin: var(--space-1) 0 0;
+  font-size: var(--text-body);
+  line-height: 1.6;
+  color: var(--color-text-muted);
+  text-wrap: pretty;
+}
+
+.montara-banner__actions {
+  grid-area: actions;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+@media (max-width: 900px) {
+  .montara-banner__card {
+    grid-template-columns: auto minmax(0, 1fr);
+    grid-template-areas:
+      "logo    eyebrow"
+      "title   title"
+      "text    text"
+      "actions actions";
+    gap: var(--space-2) var(--space-3);
+    padding: var(--space-6) var(--space-5);
+  }
+
+  .montara-banner__logo {
+    width: 66px;
+    height: 40px;
+  }
+
+  .montara-banner__eyebrow {
+    align-self: center;
+  }
+
+  .montara-banner__title {
+    margin-top: var(--space-2);
+  }
+
+  .montara-banner__actions {
+    margin-top: var(--space-2);
+  }
+}
+
+@media (max-width: 640px) {
+  .montara-banner {
+    padding: var(--space-8) var(--space-4) 0;
+  }
+
+  .montara-banner__actions {
+    flex-direction: column;
+  }
+
+  .montara-banner__actions .k-btn {
+    width: 100%;
+  }
+}
