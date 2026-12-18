@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import {
-  IconArrowRight,
   IconBrandGoogle,
   IconBrandInstagram,
   IconBrandWhatsapp,
@@ -55,7 +54,6 @@ function Footer() {
             className="footer__cta-btn footer__cta-btn--primary"
           >
             {ui.common.reserve}
-            <IconArrowRight size={16} stroke={2} />
           </Link>
           <a
             href={WHATSAPP_URL}
